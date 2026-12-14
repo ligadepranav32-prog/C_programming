@@ -1,6 +1,6 @@
 /////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 //                                                                                                                                                                 //
-// Funtion Name:pattern                                                                                                                                            //
+// Funtion Name:CountEven                                                                                                                                           //
 // Descrition:program which accept N number from user and return frequency of even numbers :-                                                                      //
 //    /*                                                                                                                                                           //
 //     input:-                                                                                                                                                     //
